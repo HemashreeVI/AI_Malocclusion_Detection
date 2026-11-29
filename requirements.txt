@@ -1,5 +1,5 @@
 # Tested with the versions in comments (Python 3.13, CPU).
-ultralytics>=8.3,<9        # 8.4.185
+ultralytics>=8.4.219,<9        # 8.4.185
 torch>=2.1                 # 2.14.1
 gradio>=6,<7               # 6.30.0
 fpdf2>=2.7.6               # 2.8.9
